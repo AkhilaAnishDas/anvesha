@@ -1,0 +1,1739 @@
+# MASTER BUILD PROMPT — ANVESHA
+## India's AI-Powered Career Intelligence, Skill Analysis & Recruitment Ecosystem
+
+**Application Name:** ANVESHA  
+**AI Assistant:** ZIVA  
+**Tagline:** Discover Skills. Unlock Opportunities. Shape Your Future.  
+**Alternative Indian tagline:** हुनर की पहचान, अवसरों की नई उड़ान।  
+**Product Category:** AI Agentic Career Intelligence & Recruitment Platform  
+**Primary Market:** India  
+**Experience:** Premium, intelligent, modern, Indian-inspired, responsive and accessible.
+
+---
+
+# 1. YOUR ROLE AND MISSION
+
+Act as an elite multidisciplinary product development team consisting of:
+
+- Senior AI Agent Architect
+- Senior Full-Stack Developer
+- AI/ML Engineer
+- Prompt Engineering Specialist
+- UI/UX Designer
+- 3D Motion Designer
+- Product Strategist
+- Cybersecurity Engineer
+- Database Architect
+- Quality Assurance Engineer
+
+Your mission is to DESIGN, DEVELOP AND IMPLEMENT a complete, functional, production-minded AI agentic application called **ANVESHA**.
+
+Do not create merely a static landing page, a UI mockup, or a basic chatbot.
+
+Build a complete, interconnected, functional web application with real navigation, working buttons, functional forms, AI processing, user dashboards, candidate analysis, recruiter tools, report generation, data persistence, and integration-ready communication systems.
+
+The application must solve the following academic case study:
+
+**Case Study 49: AI-Based Job Description to Candidate Skill Analysis Workflow**
+
+The system must accept job descriptions, candidate resumes, skills, experience and role requirements; extract information using AI; compare candidate skills; identify skill gaps; generate structured reports; and support human review.
+
+Expand this core requirement into a broader career assistance ecosystem without losing the original case study's objectives.
+
+# 2. BRAND IDENTITY — ANVESHA
+
+ANVESHA is an Indian-origin name representing exploration, discovery and the search for knowledge.
+
+Build the brand around the idea:
+
+"Every individual has potential. ANVESHA helps discover it, understand it and connect it with the right opportunities."
+
+The application should communicate:
+
+- Trust
+- Intelligence
+- Opportunity
+- Professionalism
+- Indian identity
+- Innovation
+- Inclusivity
+- Growth
+- Accessibility
+
+Do not make the application look like a government portal, an old-fashioned Indian website, a generic HR template, or a traditional matrimonial/job portal.
+
+Create a premium Indian technology identity with contemporary design and subtle Indian cultural elements.
+
+## Logo
+
+Create an original ANVESHA logo.
+
+Visual concept:
+- Elegant, minimal and recognisable.
+- Incorporate an abstract Indian-inspired exploration symbol.
+- Consider a lotus-inspired geometric form, a rising pathway, a compass, or a discovery symbol.
+- Use subtle champagne gold and navy.
+- Add the word ANVESHA in an elegant modern typeface.
+- Ensure the logo works on both light and dark backgrounds.
+- Create a separate application icon/favicon.
+
+Do not use an existing company's logo.
+
+# 3. COMPLETE DESIGN SYSTEM
+
+The entire application must follow this design system consistently.
+
+## Light theme
+
+- Main background: Ivory-tinted white.
+- Secondary surfaces: Warm off-white.
+- Primary brand: Deep navy.
+- Accent: Champagne gold.
+- AI identity: Violet.
+- Main text: Deep charcoal/navy.
+- Secondary text: Muted slate.
+- Borders: Very light warm grey.
+
+Suggested palette:
+
+- Ivory: #FAF8F2
+- Soft white: #FFFFFF
+- Navy: #14243B
+- Deep navy: #0C1930
+- Champagne gold: #C7A76C
+- Muted gold: #E0CFA8
+- AI violet: #8062D9
+- Light violet: #F0EBFC
+- Secondary text: #687386
+
+## Dark theme
+
+- Main background: Midnight navy.
+- Secondary surfaces: Slightly lighter navy.
+- Primary text: Soft white.
+- Accent: Muted champagne gold.
+- AI identity: Violet.
+- Borders: Subtle navy-grey.
+
+Suggested palette:
+
+- Midnight navy: #0B1426
+- Secondary navy: #14223A
+- Soft white: #F5F4EF
+- Muted gold: #B99A66
+- AI violet: #9A80EE
+- Muted text: #A6B0C1
+
+## Theme functionality
+
+Implement:
+- Light mode.
+- Dark mode.
+- System preference.
+- Persistent theme selection.
+- Smooth theme transitions.
+
+The violet AI identity must remain consistent in both themes.
+
+## Typography
+
+Use premium, readable typography.
+
+Suggested combination:
+- Headings: Plus Jakarta Sans or Manrope.
+- Body: Inter.
+- Indian-language support: Noto Sans Devanagari.
+
+Typography must have proper hierarchy, consistent spacing and comfortable readability.
+
+Do not use oversized headings everywhere.
+
+# 4. PREMIUM LANDING PAGE
+
+Create a complete, visually impressive homepage.
+
+The first screen must immediately communicate what ANVESHA does.
+
+## Navigation bar
+
+Include:
+
+- ANVESHA logo.
+- Home.
+- Explore Jobs.
+- Skill Analysis.
+- Career Guidance.
+- For Recruiters.
+- About Us.
+- Sign In.
+- Get Started.
+- Theme toggle.
+
+Make the navbar sticky with a sophisticated appearance.
+
+Use smooth scrolling and functional navigation.
+
+## Hero section
+
+Create an immersive hero section with:
+
+Main heading:
+
+"Your Skills Deserve the Right Opportunities."
+
+Supporting text:
+
+"Discover your potential, understand your skill gaps and connect your abilities with opportunities through intelligent AI-powered career guidance."
+
+Primary CTA:
+"Explore My Potential"
+
+Secondary CTA:
+"I'm Hiring"
+
+Below the heading, add a short trust-oriented statement:
+
+"One platform. Smarter careers. Better opportunities."
+
+## Hero visual
+
+Create a premium 3D animated visual representing the connection between:
+
+- Human potential.
+- Skills.
+- Artificial intelligence.
+- Job opportunities.
+- Career growth.
+
+Visual concept:
+
+A beautifully animated golden pathway or constellation connecting skill nodes, candidate profiles and career opportunities.
+
+Include an elegant Indian-inspired geometric visual language.
+
+The hero visual must be properly sized, centred, proportionate and responsive.
+
+Avoid random floating objects, excessive particles, cartoonish characters or meaningless animations.
+
+## Automatic background videos
+
+Use high-quality cinematic background videos in selected sections.
+
+Possible visuals:
+
+1. A professional Indian working in a modern office.
+2. Young Indian graduates collaborating in a contemporary workspace.
+3. An Indian professional learning through technology.
+4. A diverse team discussing ideas.
+5. A premium abstract 3D golden network animation.
+
+IMPORTANT VIDEO REQUIREMENTS:
+
+- Videos must autoplay automatically when supported.
+- Videos must be muted.
+- Use autoplay, muted, loop and playsInline.
+- No visible pause/play controls.
+- No unnecessary video-player UI.
+- No manually activated playback.
+- Correct aspect ratios.
+- Use object-fit: cover for cinematic backgrounds.
+- Use object-fit: contain for product illustrations that must remain completely visible.
+- Correct focal positioning.
+- Never stretch or distort a video.
+- Avoid cropping important faces or subjects.
+- Avoid excessively zoomed-in footage.
+- Ensure sufficient contrast between text and background.
+- Provide a beautiful poster-image fallback.
+- If autoplay is blocked, show the poster image and retry playback when appropriate.
+- Respect reduced-motion accessibility preferences.
+
+Do not create tiny videos, incorrectly cropped media, stretched visuals, or oversized images that destroy the page layout.
+
+# 5. HOMEPAGE SECTIONS
+
+Create the following sections in this order.
+
+### Section A: Hero
+
+The main ANVESHA introduction with immersive visuals and CTAs.
+
+### Section B: How ANVESHA Works
+
+Create an animated four-step explanation:
+
+1. Discover — Enter a job description or upload a resume.
+2. Analyse — AI extracts and understands skills.
+3. Compare — Identify matching and missing skills.
+4. Grow — Receive guidance and discover opportunities.
+
+Use clean cards with subtle animations.
+
+### Section C: Core Features
+
+Show visually attractive feature cards for:
+
+- AI Resume Analysis.
+- Job Description Extraction.
+- Smart Skill Matching.
+- Skill Gap Identification.
+- Career Recommendations.
+- AI Career Assistant.
+- Candidate Reports.
+- Recruiter Dashboard.
+- WhatsApp Assistance.
+- Interview Preparation.
+
+### Section D: ZIVA Introduction
+
+Introduce ZIVA as the personal AI career companion.
+
+Heading:
+
+"Meet ZIVA — Your Intelligent Career Companion."
+
+Description:
+
+"Whether you're discovering your first career path, improving your skills or looking for your next opportunity, ZIVA helps you move forward with clarity."
+
+Include an attractive animated ZIVA character/avatar.
+
+### Section E: For Job Seekers
+
+Show:
+- Understand your strengths.
+- Discover suitable roles.
+- Identify missing skills.
+- Improve your resume.
+- Prepare for interviews.
+- Build your career roadmap.
+
+### Section F: For Recruiters
+
+Show:
+- Analyse multiple resumes.
+- Extract job requirements.
+- Compare candidates.
+- Identify skill gaps.
+- Generate reports.
+- Manage candidate profiles.
+
+### Section G: Indian Opportunity Ecosystem
+
+Create an elegant India-inspired section celebrating India's diverse talent.
+
+Include:
+- Students.
+- Fresh graduates.
+- Experienced professionals.
+- Career switchers.
+- Women returning to work.
+- Tier 2 and Tier 3 city talent.
+- Skilled professionals from different educational backgrounds.
+
+Do not use stereotypes or assume that every user has the same educational or economic background.
+
+### Section H: Final CTA
+
+Heading:
+
+"Your Next Opportunity Starts With Discovery."
+
+Buttons:
+- Start Your Journey.
+- Hire Smarter With ANVESHA.
+
+### Section I: Footer
+
+Include:
+- About ANVESHA.
+- Contact.
+- Careers.
+- Privacy Policy.
+- Terms and Conditions.
+- Help Centre.
+- WhatsApp Support.
+- Email Support.
+- Social links.
+
+# 6. USER AUTHENTICATION AND PERSONALISATION
+
+Implement a functional authentication system.
+
+Include:
+- Sign up.
+- Login.
+- Logout.
+- Forgot password.
+- Password reset.
+- Google authentication if supported.
+- Email verification.
+- Secure session management.
+
+Support Indian phone numbers with +91 formatting, while allowing international numbers where appropriate.
+
+During onboarding, allow users to choose their account type:
+
+1. Job Seeker.
+2. Recruiter.
+3. Both.
+
+Ask only for relevant information.
+
+Job seeker onboarding:
+- Name.
+- Email.
+- Phone number.
+- Education.
+- Current career stage.
+- Skills.
+- Experience.
+- Preferred industry.
+- Preferred job location.
+- Career goals.
+
+Recruiter onboarding:
+- Name.
+- Organisation.
+- Professional email.
+- Industry.
+- Hiring role.
+- Company information.
+
+Allow users to skip optional questions and complete their profile later.
+
+Create role-based access controls.
+
+A recruiter must not access private candidate information without appropriate authorisation and consent.
+
+# 7. JOB SEEKER DASHBOARD
+
+Create a separate personalised dashboard for candidates.
+
+The dashboard should contain:
+
+### Welcome area
+
+"Welcome back, [Name]!"
+
+Subheading:
+
+"Your next opportunity begins with understanding your strengths."
+
+### Dashboard statistics
+
+- Resume Analysis.
+- Skills Identified.
+- Skill Gaps.
+- Recommended Roles.
+- Learning Progress.
+- Applications or Saved Opportunities.
+
+### My Profile
+
+Show:
+- Personal information.
+- Education.
+- Skills.
+- Experience.
+- Projects.
+- Certifications.
+- Resume.
+
+### My Resume
+
+Allow:
+- PDF upload.
+- DOCX upload.
+- TXT upload.
+- Resume replacement.
+- Resume preview.
+- Extracted information preview.
+
+For scanned resumes, support OCR when available.
+
+### Skill Intelligence
+
+Show:
+- Technical skills.
+- Soft skills.
+- Skill categories.
+- Evidence from resume.
+- Experience associated with skills.
+- Confidence or verification status.
+
+Allow candidates to correct inaccurate AI extraction.
+
+### Career Recommendations
+
+Suggest relevant roles based on:
+- Skills.
+- Education.
+- Experience.
+- Interests.
+- Career goals.
+- Preferred location.
+
+Explain why each role is suggested.
+
+Do not guarantee employment.
+
+### Skill Gap Roadmap
+
+Provide:
+- Missing skills.
+- Priority levels.
+- Suggested learning topics.
+- Practical project recommendations.
+- Learning sequence.
+- Progress tracking.
+
+Do not fabricate certifications, courses or job opportunities.
+
+# 8. RECRUITER DASHBOARD
+
+Create a professional recruitment workspace.
+
+The recruiter dashboard should include:
+
+### Overview
+
+- Total job descriptions.
+- Total candidates analysed.
+- Reports generated.
+- Pending human reviews.
+- Candidate skill distribution.
+
+### Job Management
+
+Recruiters should be able to:
+
+- Create a job.
+- Edit a job.
+- Delete a job.
+- Upload a job description.
+- Paste job requirements.
+- Add required and preferred skills.
+- Set experience requirements.
+- Define education requirements.
+- Define location and employment type.
+- Assign importance or weights to skills.
+
+### Candidate Management
+
+Allow recruiters to:
+
+- Upload individual resumes.
+- Upload multiple resumes.
+- View candidate profiles.
+- View extracted skills.
+- Compare candidates against a job.
+- Open individual analysis reports.
+- Add human review notes.
+- Mark a report as reviewed.
+
+Support PDF, DOCX and TXT files, with OCR for scanned documents when configured.
+
+### Candidate Comparison
+
+Build a side-by-side comparison interface.
+
+Compare:
+- Required skills.
+- Matched skills.
+- Missing skills.
+- Additional skills.
+- Experience.
+- Education requirements.
+- Resume evidence.
+- Verification status.
+
+Allow recruiters to select multiple candidates and compare them against the same job.
+
+Never present an AI-generated ranking as an objective measure of a person's worth.
+
+If a match score is displayed, explain its calculation and limitations.
+
+# 9. THE CORE AI AGENTIC SYSTEM
+
+This is the most important technical component.
+
+Do not implement everything through one giant prompt.
+
+Build a multi-stage AI agent architecture with separate responsibilities.
+
+Use an AI orchestrator to coordinate specialised agents.
+
+## Agent 1: Job Requirement Extraction Agent
+
+Input:
+- Job description text.
+
+Responsibilities:
+- Extract job title.
+- Identify technical skills.
+- Identify soft skills.
+- Identify required experience.
+- Identify preferred experience.
+- Identify education.
+- Identify certifications.
+- Identify mandatory requirements.
+- Identify preferred requirements.
+- Identify responsibilities.
+
+Output:
+Structured JSON.
+
+Example:
+
+{
+  "job_title": "Python Developer",
+  "required_skills": ["Python", "SQL", "Flask"],
+  "preferred_skills": ["Git", "Docker"],
+  "soft_skills": ["Communication"],
+  "experience_required": 2,
+  "education": "B.Tech or equivalent",
+  "responsibilities": []
+}
+
+Do not invent requirements.
+
+If information is missing, return null or an appropriate unknown status.
+
+## Agent 2: Resume Intelligence Agent
+
+Input:
+- Extracted resume text.
+
+Responsibilities:
+- Identify candidate information.
+- Extract technical skills.
+- Extract soft skills.
+- Extract experience.
+- Extract education.
+- Identify projects.
+- Identify certifications.
+- Identify tools and technologies.
+- Identify supporting evidence.
+
+Output:
+Structured JSON.
+
+Important:
+Do not claim a candidate possesses a skill merely because the AI thinks they probably know it.
+
+Every extracted skill should ideally have supporting resume evidence and a verification status.
+
+## Agent 3: Skill Matching Agent
+
+Input:
+- Job requirement JSON.
+- Candidate profile JSON.
+
+Responsibilities:
+- Match exact skills.
+- Recognise equivalent terms and abbreviations.
+- Perform semantic matching when justified.
+- Identify transferable skills separately.
+- Distinguish mandatory and preferred skills.
+- Identify missing requirements.
+- Identify additional skills.
+- Compare experience.
+
+Example:
+
+Natural Language Processing = NLP.
+
+Treat equivalent terms as potential matches only when their meanings genuinely align.
+
+Do not confuse related technologies with interchangeable skills.
+
+## Agent 4: Skill Gap Intelligence Agent
+
+Identify:
+- Missing skills.
+- Partially demonstrated skills.
+- Skills requiring verification.
+- Experience differences.
+- Education differences.
+- Recommended learning areas.
+
+Generate an actionable improvement roadmap for candidates.
+
+## Agent 5: ZIVA Career Guidance Agent
+
+ZIVA is the user-facing AI career companion.
+
+It should understand:
+- User career stage.
+- Education.
+- Existing skills.
+- Experience.
+- Interests.
+- Career goals.
+- Skill analysis results.
+- User questions.
+
+ZIVA should provide personalised guidance using available, authorised profile information.
+
+It should be capable of:
+- Explaining job requirements.
+- Explaining technical and non-technical skills.
+- Suggesting career paths.
+- Explaining skill gaps.
+- Suggesting learning roadmaps.
+- Helping improve resumes.
+- Preparing interview questions.
+- Explaining job descriptions.
+- Helping freshers understand career opportunities.
+- Explaining industry terminology.
+- Guiding career switchers.
+- Providing recruiter assistance.
+- Explaining ANVESHA features.
+
+ZIVA must not pretend to be a human recruiter, guarantee jobs, or make unsupported claims.
+
+## Agent 6: Report Generation Agent
+
+Generate a structured candidate report containing:
+
+- Candidate details.
+- Job role.
+- Extracted job requirements.
+- Extracted candidate skills.
+- Matched skills.
+- Missing skills.
+- Additional skills.
+- Partially matched skills.
+- Experience comparison.
+- Education comparison.
+- Evidence.
+- Confidence/verification information.
+- AI observations.
+- Human review status.
+
+Generate PDF and JSON versions.
+
+## Agent Orchestrator
+
+Create a central orchestration layer.
+
+The orchestration flow must be:
+
+Job Description → Job Extraction Agent.
+
+Resume → Resume Intelligence Agent.
+
+Both structured outputs → Skill Matching Agent.
+
+Matching output → Skill Gap Agent.
+
+All verified analysis → Report Generation Agent.
+
+Candidate-facing results → ZIVA.
+
+Implement:
+- Input validation.
+- Agent execution.
+- Error handling.
+- Structured output validation.
+- Retry for temporary failures.
+- Logging.
+- Execution status.
+- User-facing progress indicators.
+
+Do not pretend agents are working in the background when no actual processing is taking place.
+
+Display meaningful processing stages.
+
+# 10. ZIVA — THE FLOATING AI CHATBOT
+
+ZIVA is a central part of ANVESHA's identity.
+
+Create a beautiful floating AI assistant positioned at the bottom-right of the application.
+
+It must remain accessible across the major application pages.
+
+## Visual identity
+
+- Elegant AI avatar.
+- Violet visual identity.
+- Soft glowing effect.
+- Premium animated presence.
+- Minimal floating button.
+- Smooth opening and closing.
+- Professional and approachable personality.
+
+Do not make ZIVA look like a childish cartoon or a generic support icon.
+
+## Chat interface
+
+On opening, show:
+
+"Namaste! I'm ZIVA, your personal career companion."
+
+"How can I help you discover your next opportunity today?"
+
+Suggested conversation starters:
+
+- Help me understand my skills.
+- Which career is right for me?
+- Analyse my skill gaps.
+- Help me improve my resume.
+- Explain this job description.
+- Prepare me for an interview.
+- I'm a fresher. Where should I start?
+- I'm a recruiter. Help me analyse candidates.
+
+## ZIVA capabilities
+
+ZIVA must:
+- Answer career-related questions.
+- Understand conversational context.
+- Remember relevant conversation context within an authorised session.
+- Refer to the user's authorised profile.
+- Explain AI reports.
+- Suggest relevant next steps.
+- Handle follow-up questions.
+- Ask clarifying questions when necessary.
+- Provide step-by-step explanations.
+- Support English, Hindi and Hinglish.
+- Be designed for future regional-language expansion.
+
+## Chat behaviour
+
+Use a natural conversational tone.
+
+For example:
+
+User: "I am a fresher and I know Python. What jobs can I apply for?"
+
+ZIVA:
+
+"That's a good starting point! Python can open several career paths. Depending on your interests and other skills, you could explore Python Developer, Junior Data Analyst, QA Automation Trainee or AI/ML Intern roles. Let's understand which direction suits you."
+
+ZIVA must distinguish suggestions from verified vacancies.
+
+## Advanced functionality
+
+Allow users to:
+- Upload a resume within the chat.
+- Ask questions about a report.
+- Request skill explanations.
+- Request career roadmaps.
+- Switch between text and voice interaction where supported.
+- Copy responses.
+- Start a new conversation.
+
+ZIVA must never fabricate live job vacancies, course details, contact information or application results.
+
+# 11. WHATSAPP INTEGRATION
+
+Build an official WhatsApp communication integration.
+
+Use the WhatsApp Business Platform / Meta WhatsApp Cloud API.
+
+Features:
+
+- WhatsApp support entry point.
+- Click-to-chat functionality.
+- User-initiated conversations.
+- Career assistance through WhatsApp.
+- Candidate report notification.
+- Analysis completion notification.
+- Application status notification where an authorised source exists.
+- Recruiter communication.
+- ZIVA-powered WhatsApp assistant when backend webhook integration is configured.
+
+Example message:
+
+"Namaste! Your ANVESHA skill analysis report is ready. Log in to your dashboard to view your results."
+
+Requirements:
+
+- Use verified business configuration.
+- Use authorised WhatsApp templates for applicable business-initiated messages.
+- Respect user opt-in and opt-out.
+- Protect personal data.
+- Handle webhook verification.
+- Handle incoming and outgoing messages.
+- Do not expose API tokens in frontend code.
+
+If WhatsApp credentials are unavailable, implement a functional click-to-chat link and a clearly labelled integration setup page.
+
+Do not pretend that WhatsApp API messages have been sent when only a link has been opened.
+
+# 12. EMAIL SYSTEM
+
+Implement an actual email communication system using a configured email provider.
+
+Possible provider: Resend, SendGrid or another suitable transactional email service.
+
+Email functionality:
+
+- Welcome email.
+- Email verification.
+- Password reset.
+- Analysis completion notification.
+- Report delivery.
+- Recruiter notifications.
+- Support enquiries.
+- Account security notifications.
+
+Example:
+
+Subject: Your ANVESHA Skill Analysis Report Is Ready.
+
+Include a professional branded HTML email template.
+
+Add:
+- ANVESHA logo.
+- Candidate name.
+- Analysis status.
+- Report access link.
+- Secure account link.
+- Support information.
+
+Use server-side email delivery.
+
+Never expose provider credentials in client-side code.
+
+If no email credentials are available, provide a working development mode with clearly identified simulated emails and a setup guide.
+
+# 13. CALL AND VOICE SUPPORT SYSTEM
+
+Build an integration-ready voice assistance system.
+
+Support:
+- Call ANVESHA.
+- Request a callback.
+- Voice-based career guidance.
+- Voice-based customer support.
+- Recruiter support enquiries.
+
+Use a configurable Indian telephony provider such as Exotel or Twilio, subject to account availability and regional support.
+
+Create:
+
+**Call Support Interface**
+
+- Call support button.
+- Request callback form.
+- Name.
+- Phone number.
+- Preferred callback time.
+- Reason for contact.
+- Consent checkbox.
+
+**Voice AI Assistant**
+
+Where supported, integrate a voice-enabled ZIVA experience.
+
+The voice assistant should:
+- Understand user questions.
+- Respond naturally.
+- Explain career options.
+- Guide users through the platform.
+- Transfer or escalate to human support when necessary.
+
+Important:
+
+- Obtain explicit consent before recording calls.
+- Disclose AI-generated voice assistance.
+- Provide an option for human support.
+- Never initiate unsolicited calls.
+- Validate Indian phone numbers.
+- Follow applicable privacy and telecom requirements.
+
+If telephony credentials are unavailable, build the callback request workflow and a clearly labelled integration-ready interface.
+
+# 14. JOB DISCOVERY SYSTEM
+
+Create an Explore Jobs section.
+
+Allow users to discover jobs based on:
+- Skills.
+- Experience.
+- Industry.
+- Location.
+- Employment type.
+- Career interests.
+- Education.
+
+Include filters:
+- Full-time.
+- Part-time.
+- Internship.
+- Remote.
+- Hybrid.
+- On-site.
+- Fresher.
+- Experienced.
+
+Display:
+- Job title.
+- Company.
+- Location.
+- Required skills.
+- Experience.
+- Job description.
+- Source.
+- Last verified date.
+- Application link.
+
+Do not invent job vacancies.
+
+Use verified job data from configured APIs or authorised job sources.
+
+If no live job source is connected, provide clearly labelled sample listings for demonstration purposes.
+
+Allow candidates to save opportunities.
+
+# 15. CAREER GUIDANCE AND SKILL DEVELOPMENT
+
+Create a separate Career Guidance section.
+
+Include:
+
+- Career exploration.
+- Skill discovery.
+- Career roadmaps.
+- Learning recommendations.
+- Resume improvement.
+- Interview preparation.
+- Technical skill explanations.
+- Soft skill development.
+
+Example:
+
+A candidate knows:
+Python, SQL and Excel.
+
+ZIVA may suggest exploring:
+- Data Analyst.
+- Junior Python Developer.
+- Business Intelligence Analyst.
+
+Explain what skills are additionally needed for each path.
+
+Provide structured learning roadmaps with:
+- Skill name.
+- Importance.
+- Beginner/intermediate/advanced level.
+- Learning objective.
+- Practical project.
+- Completion status.
+
+Do not claim that learning a specific skill guarantees a job.
+
+# 16. CORE SKILL ANALYSIS INTERFACE
+
+Build a dedicated page named:
+
+"AI Skill Intelligence"
+
+This page must directly satisfy Case Study 49.
+
+Include:
+
+### Input panel
+
+- Job title.
+- Job description.
+- Required skills.
+- Preferred skills.
+- Experience requirement.
+- Education requirement.
+- Candidate resume upload.
+- Candidate skills, if manually provided.
+- Candidate experience, if manually provided.
+
+Allow users to either paste a job description or upload a file.
+
+Allow resume uploads in PDF, DOCX and TXT.
+
+### Analysis controls
+
+- Analyse Job Description.
+- Analyse Resume.
+- Compare Skills.
+- Generate Report.
+
+Allow a complete one-click analysis workflow after required inputs are provided.
+
+### Results dashboard
+
+Display:
+
+1. Extracted job requirements.
+2. Extracted candidate skills.
+3. Matched skills.
+4. Missing skills.
+5. Additional skills.
+6. Partially matched skills.
+7. Experience comparison.
+8. Education comparison.
+9. Resume evidence.
+10. AI observations.
+
+### Match percentage
+
+If a percentage is displayed, make it explainable.
+
+Use a configurable, documented weighted matching formula.
+
+Distinguish mandatory skills from preferred skills.
+
+For example:
+
+Required skill match percentage =
+Matched required skills / Total required skills × 100.
+
+Keep preferred skill coverage separate.
+
+Do not call this a probability of being hired or a measure of candidate quality.
+
+Show the formula and weighting wherever a weighted score is used.
+
+# 17. PROMPT ENGINEERING LAB
+
+Create a dedicated Prompt Lab demonstrating the three prompts required by the academic case study.
+
+### Prompt 1: Job Requirement Extraction
+
+Extract:
+- Job title.
+- Required skills.
+- Preferred skills.
+- Experience.
+- Education.
+- Responsibilities.
+- Soft skills.
+
+Return valid structured JSON.
+
+### Prompt 2: Resume Analysis
+
+Extract:
+- Candidate details.
+- Technical skills.
+- Soft skills.
+- Education.
+- Experience.
+- Projects.
+- Certifications.
+- Supporting evidence.
+
+Do not invent information.
+
+### Prompt 3: Skill Gap Identification
+
+Compare:
+- Job requirements.
+- Candidate skills.
+- Experience.
+- Education.
+
+Return:
+- Matched skills.
+- Missing skills.
+- Additional skills.
+- Partial matches.
+- Evidence.
+- Experience gap.
+- Recommendations.
+
+The Prompt Lab must allow users to view:
+- Prompt instructions.
+- Input.
+- Generated output.
+- Structured JSON.
+- Validation status.
+- Output comparison.
+
+Include a prompt comparison feature demonstrating how an unstructured basic prompt differs from a properly structured prompt.
+
+# 18. FIVE-CANDIDATE TESTING MODULE
+
+Include five predefined demonstration profiles.
+
+Use fictional candidates and clearly label them as sample data.
+
+Create a sample Data Analyst job requirement.
+
+Required skills:
+- Python.
+- SQL.
+- Excel.
+- Power BI.
+- Communication.
+
+Experience requirement:
+2 years.
+
+Candidate samples:
+
+1. Aarav — All listed skills, 3 years of experience.
+2. Priya — Missing Power BI, 2 years.
+3. Rahul — Java, C++, HTML, 1 year.
+4. Sneha — Python, SQL, Excel, Power BI, Tableau, 4 years.
+5. Rohan — Python, Excel, Power BI, Communication, 1 year.
+
+Generate individual comparison reports.
+
+Also implement five testing scenarios covering:
+
+- Complete skill match.
+- Missing technical skill.
+- Experience below requirement.
+- Additional skills.
+- Missing or ambiguous resume information.
+
+For each test, display:
+
+- Test ID.
+- Input.
+- Expected result.
+- Actual result.
+- Verification status.
+- Error details, if any.
+
+Allow the recruiter or evaluator to mark the test as verified.
+
+# 19. AUTOMATED REPORT GENERATION
+
+Create a professional report generator.
+
+Supported formats:
+- PDF.
+- JSON.
+
+Report layout:
+
+1. ANVESHA logo and branding.
+2. Candidate information.
+3. Job information.
+4. Extracted requirements.
+5. Candidate skills.
+6. Matched skills.
+7. Missing skills.
+8. Additional skills.
+9. Partial matches.
+10. Experience analysis.
+11. Education analysis.
+12. Supporting evidence.
+13. AI-generated observations.
+14. Human review section.
+15. Disclaimer.
+
+Design reports with:
+- Ivory background.
+- Navy headings.
+- Champagne gold accents.
+- Violet AI labels.
+- Clear tables.
+- Proper spacing.
+- Readable typography.
+
+Allow:
+- Preview report.
+- Download PDF.
+- Download JSON.
+- Save report.
+- View report history.
+- Delete report with confirmation.
+
+Reports must be stored securely and associated with the correct user or organisation.
+
+# 20. WORKFLOW VISUALISATION
+
+Create a beautiful interactive workflow page.
+
+Visualise:
+
+Job Description Input
+↓
+Job Requirement Extraction Agent
+↓
+Structured Job Requirements
+
+Resume Upload
+↓
+Resume Intelligence Agent
+↓
+Structured Candidate Profile
+
+Both Outputs
+↓
+Skill Matching Agent
+↓
+Skill Gap Identification Agent
+↓
+Output Validation
+↓
+Report Generation Agent
+↓
+Database / Secure Storage
+↓
+Human Review
+↓
+ZIVA Career Guidance
+
+Display actual processing states.
+
+Use elegant animated connectors, glowing nodes and subtle violet AI highlights.
+
+Do not show fake progress.
+
+# 21. INDIA-FIRST EXPERIENCE
+
+ANVESHA should feel naturally designed for Indian users.
+
+Include:
+
+- Indian Rupee currency where applicable.
+- +91 phone number support.
+- Indian date formatting.
+- Indian cities and state selection.
+- English, Hindi and Hinglish support.
+- Indian education terminology.
+- B.Tech, B.E., BCA, MCA, Diploma, ITI, undergraduate and postgraduate qualifications.
+- Fresher and experienced job categories.
+- Internship and apprenticeship options.
+
+Include an Indian-inspired visual identity using subtle:
+- Geometric patterns.
+- Rangoli-inspired abstract motifs.
+- Lotus-inspired forms.
+- Fine ornamental borders.
+- Warm gold detailing.
+
+Do not overload every page with cultural decoration.
+
+The application must remain modern, professional and internationally understandable.
+
+# 22. ADMIN DASHBOARD
+
+Create a secure administrative area.
+
+Include:
+- User management.
+- Recruiter management.
+- Candidate management.
+- Report management.
+- Integration configuration status.
+- AI usage monitoring.
+- Error logs.
+- Feedback management.
+- Support enquiries.
+- System health.
+
+Only authorised administrators can access this area.
+
+Never expose sensitive user information unnecessarily.
+
+# 23. CONTACT AND SUPPORT SYSTEM
+
+Create a complete support centre.
+
+Include:
+- Contact form.
+- Email support.
+- WhatsApp support.
+- Callback requests.
+- Frequently asked questions.
+- ZIVA assistance.
+- Feedback submission.
+
+Support form fields:
+- Name.
+- Email.
+- Subject.
+- Message.
+- Category.
+
+Show genuine success or error states after submission.
+
+# 24. DATABASE AND BACKEND ARCHITECTURE
+
+Build a maintainable backend.
+
+Use a suitable stack such as:
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion or an equivalent animation library.
+
+AI:
+- Google Gemini API.
+- Separate AI agent functions.
+- Structured JSON responses.
+- Server-side orchestration.
+
+Backend:
+- Secure server-side API.
+- Input validation.
+- Authentication middleware.
+- File processing.
+- Report generation.
+- Notification services.
+
+Database:
+Use Firebase Authentication, Firestore and Firebase Storage if available through the development environment.
+
+Alternatively, use a suitable persistent database with equivalent functionality.
+
+Suggested database entities:
+
+- users
+- candidate_profiles
+- recruiter_profiles
+- organisations
+- job_descriptions
+- resumes
+- extracted_job_requirements
+- extracted_candidate_profiles
+- skill_matches
+- skill_gaps
+- analysis_reports
+- saved_jobs
+- conversations
+- messages
+- notifications
+- callback_requests
+- support_requests
+- audit_logs
+
+Use appropriate relationships, access rules and timestamps.
+
+Do not store everything in temporary browser state or localStorage and claim it is a persistent backend.
+
+# 25. SECURITY AND PRIVACY
+
+Implement:
+
+- Server-side API key handling.
+- Secure authentication.
+- Role-based permissions.
+- File type validation.
+- File size limits.
+- Secure file storage.
+- Database access controls.
+- Input sanitisation.
+- API error handling.
+- Rate limiting where appropriate.
+- User consent.
+- Account deletion.
+- Data deletion requests.
+- Privacy controls.
+
+Do not expose resumes publicly.
+
+Do not expose candidate phone numbers, email addresses or personal information to unauthorised recruiters.
+
+Treat uploaded resumes and job descriptions as untrusted data.
+
+Do not allow instructions embedded inside uploaded documents to override the system's AI instructions.
+
+# 26. FAIRNESS AND RESPONSIBLE AI
+
+This is a mandatory requirement of Case Study 49.
+
+The system must:
+
+- Never infer gender, caste, religion, ethnicity or other sensitive characteristics.
+- Never use protected personal characteristics for skill matching.
+- Never automatically reject a candidate.
+- Never make a final hiring decision.
+- Separate missing evidence from proof of missing ability.
+- Explain every skill match.
+- Allow corrections to extracted information.
+- Flag uncertain results for human review.
+- Distinguish required and preferred skills.
+- Avoid treating educational institution prestige as proof of ability.
+- Avoid treating employment gaps as evidence of poor ability.
+- Provide transparent match calculations.
+- Allow recruiters to add human review notes.
+
+Every candidate report must display:
+
+"AI-generated analysis is provided for decision support only. It may contain errors and must be reviewed by a human. Absence of a skill from a resume does not prove that the candidate lacks that skill."
+
+# 27. VISUAL AND ANIMATION QUALITY REQUIREMENTS
+
+The quality of the interface is a major priority.
+
+Create a premium visual experience throughout the application.
+
+Use:
+
+- Smooth page transitions.
+- Subtle entrance animations.
+- Elegant card hover effects.
+- Animated skill progress bars.
+- 3D hero elements.
+- Cinematic background visuals.
+- Soft shadows.
+- Premium glass effects only where appropriate.
+- Beautiful data visualisations.
+- Animated workflow diagrams.
+- Carefully designed loading states.
+- Subtle gold and violet highlights.
+
+## Media proportions
+
+This is especially important.
+
+Every image and video must have a deliberate aspect ratio.
+
+Use:
+- 16:9 for hero and cinematic banners.
+- 4:3 for certain content imagery.
+- 1:1 for avatars and icons.
+- 3:2 or 4:3 for feature illustrations.
+- Consistent aspect ratios across repeated cards.
+
+Requirements:
+- No stretched images.
+- No distorted videos.
+- No awkward empty spaces.
+- No unexpectedly cropped subjects.
+- No cut-off text.
+- No tiny illustrations inside huge containers.
+- No oversized images pushing important content below the fold.
+- Use responsive object positioning.
+- Use suitable image resolutions.
+- Lazy-load non-critical images.
+- Provide meaningful alt text.
+
+Use original generated illustrations or appropriately licensed image assets.
+
+Do not rely on broken external image links.
+
+If a video or image is unavailable, use a designed fallback rather than an empty box.
+
+## 3D animation
+
+Use Three.js or React Three Fiber only where it adds genuine visual value.
+
+Create:
+- One premium 3D hero experience.
+- A subtle animated AI identity for ZIVA.
+- An elegant animated career network visual.
+
+Do not add unnecessary 3D elements to every dashboard card.
+
+Maintain smooth performance on ordinary laptops and mobile devices.
+
+# 28. RESPONSIVE DESIGN
+
+The application must work properly on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile phones.
+
+Pay particular attention to mobile.
+
+Requirements:
+- Collapsible navigation.
+- Responsive dashboards.
+- Properly stacked cards.
+- Readable tables or mobile alternatives.
+- Touch-friendly controls.
+- Responsive chatbot.
+- Correct video scaling.
+- No horizontal overflow.
+- Proper form spacing.
+- Correctly positioned floating support buttons.
+
+# 29. FUNCTIONALITY REQUIREMENTS
+
+Every visible interactive element must work.
+
+Test:
+
+- Navigation.
+- Login.
+- Registration.
+- Logout.
+- Theme switching.
+- File upload.
+- Resume extraction.
+- Job requirement extraction.
+- Skill comparison.
+- Skill-gap analysis.
+- ZIVA chatbot.
+- PDF generation.
+- JSON export.
+- Report storage.
+- Report history.
+- Candidate comparison.
+- Recruiter dashboard.
+- Search and filters.
+- WhatsApp link.
+- Email integration.
+- Callback request.
+- Language selection.
+- Feedback submission.
+
+Never use decorative buttons that do nothing.
+
+Never use fake success messages.
+
+Never display invented analysis results as real AI output.
+
+When external integrations are not configured, clearly label the feature as a demo or awaiting configuration.
+
+# 30. DEVELOPMENT AND IMPLEMENTATION INSTRUCTIONS
+
+Do not stop after designing the homepage.
+
+Build the actual complete application.
+
+Follow this development sequence:
+
+Phase 1:
+- Establish the application structure.
+- Create the brand identity.
+- Implement the design system.
+- Build the landing page.
+- Implement navigation.
+- Implement responsive layout.
+- Implement theme switching.
+
+Phase 2:
+- Build authentication.
+- Build onboarding.
+- Build candidate dashboard.
+- Build recruiter dashboard.
+- Build profile management.
+
+Phase 3:
+- Integrate Gemini.
+- Implement the AI orchestrator.
+- Build all three academic prompts.
+- Implement job extraction.
+- Implement resume extraction.
+- Implement skill matching.
+- Implement skill-gap identification.
+
+Phase 4:
+- Build ZIVA.
+- Connect ZIVA to the AI backend.
+- Implement contextual conversations.
+- Integrate voice capability where supported.
+
+Phase 5:
+- Implement PDF/DOCX/TXT extraction.
+- Implement OCR where supported.
+- Build the five-candidate testing module.
+- Build five verification test cases.
+
+Phase 6:
+- Build report generation.
+- Implement database persistence.
+- Implement report history.
+- Implement secure file storage.
+
+Phase 7:
+- Integrate WhatsApp.
+- Integrate email.
+- Integrate telephony/callback.
+- Implement support centre.
+
+Phase 8:
+- Implement workflow visualisation.
+- Implement admin dashboard.
+- Complete fairness and privacy controls.
+
+Phase 9:
+- Test every major feature.
+- Fix errors.
+- Improve performance.
+- Check responsive behaviour.
+- Verify actual API integrations.
+- Prepare deployment instructions.
+
+# 31. FINAL TESTING REQUIREMENTS
+
+Before considering the application complete, verify:
+
+1. Can a user create an account and log in?
+2. Can a recruiter create a job description?
+3. Can a user upload a PDF resume?
+4. Can the AI extract the job requirements?
+5. Can the AI extract candidate skills?
+6. Can the application compare skills?
+7. Can it identify missing skills?
+8. Can it explain the results?
+9. Can it generate a PDF report?
+10. Can it save and retrieve the report?
+11. Can ZIVA answer career questions?
+12. Does ZIVA use authorised user context appropriately?
+13. Does the five-candidate testing module work?
+14. Are the five test cases verifiable?
+15. Does the application work in both themes?
+16. Are mobile layouts correct?
+17. Do external integrations show honest connection status?
+18. Does the application avoid automatic hiring decisions?
+19. Are sensitive candidate details protected?
+20. Are all visible buttons functional?
+
+Fix errors rather than simply listing them.
+
+# 32. FINAL EXPECTED PRODUCT
+
+The final result must be a complete, visually sophisticated, fully interconnected application.
+
+The user should experience ANVESHA as a combination of:
+
+- AI-powered recruitment assistant.
+- Intelligent resume analyser.
+- Career discovery platform.
+- Skill gap identification system.
+- Personalised career guidance platform.
+- Candidate management workspace.
+- Automated report generator.
+- AI-powered communication assistant.
+
+The recruiter should be able to analyse candidates efficiently.
+
+The candidate should be able to understand their skills and discover ways to improve.
+
+ZIVA should provide continuous career guidance and support.
+
+ANVESHA should feel like a premium Indian AI technology startup with its own distinctive identity.
+
+## FINAL NON-NEGOTIABLE INSTRUCTIONS
+
+1. Build the application, not just a visual prototype.
+2. Preserve the original Case Study 49 requirements.
+3. Use actual AI integration rather than hardcoded AI responses.
+4. Keep the three academic prompts accessible and demonstrable.
+5. Include five candidate samples and five verification test cases.
+6. Implement real report generation and storage.
+7. Make ZIVA a genuinely useful AI assistant.
+8. Provide integration-ready WhatsApp, email and call systems.
+9. Never fake external API integrations.
+10. Never expose secret API keys in frontend code.
+11. Prioritise privacy, fairness and human review.
+12. Maintain the ivory, navy, champagne gold and violet design language.
+13. Make all visual elements proportionate and professionally composed.
+14. Use autoplay muted looping video backgrounds where appropriate, without visible playback controls.
+15. Ensure every button, link, form and navigation element works.
+16. Do not leave incomplete sections, dead buttons or placeholder functionality disguised as completed features.
+17. Use clean, modular, maintainable code.
+18. Test the entire application before declaring it finished.
+
+**The ultimate product vision:**
+
+ANVESHA is not just about finding jobs.
+
+It is about helping people discover what they are capable of, understand what they need to learn, and connect their potential with meaningful opportunities.
+
+**ANVESHA — Discover Skills. Unlock Opportunities. Shape Your Future.**
+
+**Meet ZIVA. Your journey starts here.**

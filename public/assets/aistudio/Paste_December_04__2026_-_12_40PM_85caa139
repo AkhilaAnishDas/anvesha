@@ -1,0 +1,1474 @@
+Case Study 49: AI-Based Job Description to Candidate Skill Analysis Workflow
+Let's understand this entire case study from absolute zero, as if you are learning it for the first time.
+
+I'll explain:
+- Every heading.
+- Every sentence.
+- Every important word.
+- What problem you are solving.
+- Why you are solving it.
+- How the system actually works.
+- What you need to build.
+- What every deliverable means.
+- What you need to submit to your professor.
+First, understand one important thing: This is not simply an AI chatbot that reads a resume and says whether someone is suitable for a job.
+
+You are building an AI-powered skill analysis system that reads a job description, reads candidate resumes, compares their skills, identifies missing skills, and generates reports for recruiters.
+
+PART 1: Understanding the title word by word
+AI-Based Job Description to Candidate Skill Analysis Workflow
+
+
+
+
+
+
+
+
+recrew.ai
+
+
+Let's divide the title into six parts.
+
+1. AI-Based
+- AI = Artificial Intelligence.
+- Artificial = Something created by humans.
+- Intelligence = Ability to understand, learn, analyse and make decisions.
+- AI-Based = A system that uses artificial intelligence to perform tasks.
+In your project, AI will understand the job description and resume and extract relevant information.
+
+2. Job Description (JD)
+
+A job description is a document created by a company explaining what kind of employee it wants to hire.
+
+Example:
+
+A company wants a Python Developer.
+
+Its job description might say:
+- Must know Python.
+- Must understand SQL.
+- Should know Flask.
+- Must have problem-solving skills.
+- Should have 2 years of experience.
+This document tells us what the company expects from a candidate.
+
+3. Candidate
+
+A candidate is a person who applies for a job.
+
+Example:
+
+Akhila applies for a Python Developer position.
+
+Akhila is now a candidate for that job.
+
+4. Skill
+
+A skill is an ability or knowledge that someone possesses.
+
+Examples:
+- Python
+- Java
+- C++
+- Communication
+- Leadership
+- SQL
+- Machine Learning
+5. Analysis
+
+Analysis means carefully examining information to understand it.
+
+Your system examines:
+- What skills the company requires.
+- What skills the candidate possesses.
+- Which skills match.
+- Which skills are missing.
+6. Workflow
+
+Workflow means a sequence of connected steps performed to complete a task.
+
+For example:
+
+Job Description → Resume → AI Extraction → Skill Comparison → Skill Gap → Report
+
+In one simple sentence:
+
+You are creating an AI system that understands what a company wants and compares it with what a job applicant knows.
+
+PART 2: Understanding the problem statement
+Your case study says:
+Recruiters receive job descriptions and candidate resumes in different formats.
+
+Let's understand every part.
+1. Recruiters
+A recruiter is a person responsible for hiring employees for a company.
+
+For example:
+
+Imagine Google wants to hire 100 software developers.
+
+Google's recruitment team receives applications from hundreds or thousands of people.
+
+The people responsible for reviewing applications are called recruiters.
+
+Their responsibilities include:
+- Understanding job requirements.
+- Reading candidate resumes.
+- Identifying qualified candidates.
+- Conducting interviews.
+- Coordinating the hiring process.
+2. Receive job descriptions
+Companies send recruiters job descriptions explaining the requirements of a position.
+
+For example:
+JOB DESCRIPTION
+Example
+
+Python Developer
+Required technical skills
+- Python
+- SQL
+- Flask
+- Git
+Experience
+
+- Minimum 2 years
+
+Additional requirements
+- Problem-solving
+- Communication
+- Teamwork
+
+This is what the recruiter needs to understand before reviewing candidates.
+3. Candidate resumes
+A resume is a document containing information about a person's:
+- Name.
+- Education.
+- Skills.
+- Work experience.
+- Projects.
+- Certifications.
+- Achievements.
+For example:
+CANDIDATE RESUME
+Example
+
+Aarav Sharma
+Education: B.Tech Computer Science
+
+Skills:
+- Python
+- SQL
+- C++
+- Git
+- Communication
+Experience: 1 year internship
+
+Projects:
+- Student Management System using Python.
+- Database Management Project using SQL.
+
+This is the information the AI needs to analyse.
+4. Different formats
+This is a very important part of your case study.
+
+Candidates don't always submit resumes in the same format.
+
+Some submit PDF files.
+
+
+
+
+
+
+
+
+
+
+PDF
+
+Portable Document Format.
+
+
+
+
+
+
+
+
+
+
+
+
+DOCX
+
+Microsoft Word document.
+
+
+
+
+
+
+
+
+
+
+
+
+TXT
+
+Plain text file.
+
+
+
+
+
+
+
+
+
+
+
+
+Scanned resume
+
+An image of a printed or handwritten document.
+
+
+Why does this matter?
+
+Because your system should be able to accept different resume formats and extract their information.
+
+For example:
+- PDF → Extract text from PDF.
+- DOCX → Extract text from Word.
+- TXT → Read the text directly.
+- Scanned PDF/image → Use OCR (Optical Character Recognition) to convert image text into machine-readable text.
+OCR means converting text appearing in an image into actual digital text.
+
+PART 3: Understanding the actual problem
+Your case study continues:
+Identifying matching skills manually can take time.
+
+Let's understand this.
+
+Imagine a company receives 500 resumes for one Python Developer vacancy.
+
+The recruiter has to:
+1. Open the job description.
+2. Read the requirements.
+3. Open the first resume.
+4. Identify the candidate's skills.
+5. Compare those skills with the job requirements.
+6. Repeat this for all 500 candidates.
+This takes considerable time.
+
+For example:
+
+The company requires:
+Required skill	Importance
+Python	Must have
+SQL	Must have
+Flask	Must have
+Git	Preferred
+Communication	Preferred
+
+Now consider these three candidates:
+Candidate	Skills
+Aarav	Python, SQL, Git
+Priya	Python, SQL, Flask, Git
+Rahul	Java, C++, HTML
+
+A recruiter needs to identify:
+- Who has the required skills?
+- Who is missing some skills?
+- Who has additional skills?
+- Who might need training?
+Your AI system automates much of this comparison.
+
+Important: Automating analysis does not mean automating the final hiring decision. Humans should review the results.
+
+PART 4: Understanding what you need to develop
+Your problem statement says:
+Develop an AI workflow that extracts job requirements, analyses candidate information, compares skills and generates a structured skill-gap report for human review.
+
+This one sentence contains almost your entire project.
+
+Let's divide it into five stages.
+Stage 1: Extract job requirements
+What does extract mean?
+
+Extract = Take out specific information from a larger document.
+
+Suppose the company gives your application this job description:
+We are looking for a Python Developer.
+
+The candidate should know Python,
+SQL, Flask and Git.
+
+Minimum experience required is 2 years.
+
+Good communication and problem-solving
+skills are also required.
+
+
+Your AI reads the entire paragraph and extracts:
+{
+  "role": "Python Developer",
+  "technical_skills": [
+    "Python",
+    "SQL",
+    "Flask",
+    "Git"
+  ],
+  "experience": "2 years",
+  "soft_skills": [
+    "Communication",
+    "Problem-solving"
+  ]
+}
+
+
+Why JSON?
+
+JSON stands for JavaScript Object Notation.
+
+It is a structured format used to organise and exchange information.
+
+Instead of receiving an unorganised paragraph, your application receives organised information that it can process.
+
+Stage 1 output
+ A structured list of job requirements.
+
+Stage 2: Analyse candidate information
+Now your system receives a candidate's resume.
+
+Example:
+Name: Aarav Sharma
+
+Education: B.Tech CSE
+
+Skills:
+Python, SQL, C++, Git,
+Communication, Problem-solving.
+
+Experience:
+1 year internship.
+
+Projects:
+Python Student Management System.
+SQL Database Project.
+
+
+The AI reads this information and extracts:
+{
+  "name": "Aarav Sharma",
+  "skills": [
+    "Python",
+    "SQL",
+    "C++",
+    "Git",
+    "Communication",
+    "Problem-solving"
+  ],
+  "experience": "1 year",
+  "education": "B.Tech CSE"
+}
+
+
+Notice the difference:
+- Stage 1 extracts what the company wants.
+- Stage 2 extracts what the candidate has.
+These are two different processes.
+
+Stage 2 output
+ A structured candidate profile.
+
+Stage 3: Compare skills
+This is the most important part of your project.
+
+Your application now has two sets of information.
+Company requires
+- Python
+- SQL
+- Flask
+- Git
+- Communication
+- Problem-solving
+
+
+Candidate has
+- Python
+- SQL
+- C++
+- Git
+- Communication
+- Problem-solving
+
+
+
+Your system compares these two lists.
+Skill	Result
+Python	Matched
+SQL	Matched
+Flask	Missing
+Git	Matched
+Communication	Matched
+Problem-solving	Matched
+
+This is called skill comparison.
+
+The system checks whether a required skill exists in the candidate's extracted skills.
+
+You can implement basic comparison using programming logic such as:
+if (candidateSkills contains requiredSkill)
+{
+    cout << "Matched";
+}
+else
+{
+    cout << "Missing";
+}
+
+
+In a real implementation, you might use sets, normalisation, and semantic matching to handle different ways of describing the same skill.
+
+For example:
+- Machine Learning
+- ML
+These might refer to the same skill.
+
+Stage 3 output
+ Matched and missing skills.
+
+Stage 4: Identify skill gaps
+What does skill gap mean?
+
+A skill gap is the difference between the skills required for a particular job and the skills demonstrated by a candidate.
+
+Example:
+
+The company requires Flask.
+
+Aarav's resume does not mention Flask.
+
+Therefore:
+
+Flask = Skill gap.
+Aarav's skill-gap analysis
+Python
+Matched
+
+SQL
+Matched
+
+Flask
+Missing
+
+Git
+Matched
+
+
+Recommendation
+
+The candidate should improve Flask knowledge to better align with the job requirements.
+
+A skill gap does not automatically mean the candidate is bad.
+
+It only means that the candidate's resume does not demonstrate a particular required skill.
+
+Stage 4 output
+ A list of missing skills and possible improvement areas.
+
+Stage 5: Generate a structured report
+Your final stage is to combine all the information into a report.
+
+For example:
+CANDIDATE ANALYSIS REPORT
+Sample
+
+Aarav Sharma
+Position: Python Developer
+5
+Matched skills
+
+1
+Missing skills
+
+
+Matched skills
+- Python
+- SQL
+- Git
+- Communication
+- Problem-solving
+Missing skills
+
+- Flask
+
+Experience comparison
+- Required: 2 years
+- Candidate: 1 year
+- Gap: 1 year
+AI-generated observation
+
+The candidate demonstrates several relevant technical and soft skills. Flask is not listed in the resume, and the stated experience is below the specified requirement. Human review is recommended.
+
+Illustrative report. Not a hiring decision.
+
+What does structured mean?
+
+Structured means information is arranged in an organised format with clearly defined sections.
+
+What does human review mean?
+
+A real recruiter checks the report and makes the final decision.
+
+The AI is an assistant, not the employer.
+
+PART 5: Understanding the OUTCOMES
+Your case study provides four outcomes.
+
+An outcome means what you are expected to learn after completing the project.
+Outcome 1: Understand multi-stage AI processing
+Let's break down the words.
+- Multi = More than one.
+- Stage = Step or phase.
+- Processing = Performing operations on information.
+Therefore, multi-stage AI processing means completing a task through multiple connected AI processing stages.
+
+Your project has three main AI stages:
+AI Stage 1
+
+Job Description Extraction
+
+AI Stage 2
+
+Resume Analysis
+
+AI Stage 3
+
+Skill-Gap Identification
+
+Final Result
+
+Structured Report
+
+
+Why is this important?
+
+Because you are learning how a large task can be divided into smaller AI tasks.
+Outcome 2: Learn information extraction and comparison
+Two important concepts:
+
+Information extraction
+
+Finding useful information from a large amount of text.
+
+Example:
+
+From 500 words in a resume, extract:
+- Python
+- SQL
+- Education
+- Experience
+Information comparison
+
+Checking two sets of extracted information against each other.
+
+Example:
+- Required: Python.
+- Candidate has: Python.
+- Result: Matched.
+This is what you will practically implement.
+Outcome 3: Apply structured prompts for skill analysis
+This is where prompt engineering comes in.
+
+First, understand what a prompt is.
+
+A prompt is an instruction or question given to an AI model.
+
+Example:
+
+You tell an AI:
+
+"Read this resume and identify all technical skills, soft skills, education and work experience. Return the results in JSON format."
+
+This instruction is called a prompt.
+
+Prompt engineering means designing effective instructions so the AI produces accurate, useful and properly structured results.
+
+Your professor specifically wants three prompts.
+
+We will discuss those in Part 6.
+Outcome 4: Understand bias and limitations in AI-based candidate assessment
+This is extremely important.
+
+First, what is bias?
+
+Bias means unfair preference or judgement towards someone or something.
+
+Imagine two candidates:
+Candidate A	Candidate B
+Male	Female
+Python	Python
+SQL	SQL
+Same experience	Same experience
+
+Suppose an AI system gives Candidate A a higher score simply because of gender.
+
+That is gender bias.
+
+The system must not favour or discriminate against candidates based on:
+- Gender.
+- Religion.
+- Caste.
+- Race.
+- Disability.
+- Age.
+- Other irrelevant personal characteristics.
+What are limitations?
+
+Limitations are things the system cannot do perfectly.
+
+Examples:
+1. A candidate may know Python but forget to mention it in their resume.
+2. AI may misunderstand an abbreviation.
+3. AI may incorrectly extract a skill.
+4. A candidate may have experience that is not clearly documented.
+5. AI may confuse similar technologies.
+6. A resume may contain misleading information.
+Therefore, your system should never automatically reject candidates.
+
+Its purpose is to help recruiters analyse information, not replace human judgement.
+
+PART 6: Understanding the DELIVERABLES
+A deliverable is something you must create and show as proof that you completed the project.
+
+Your case study lists four deliverable categories.
+Deliverable 1: Working Prototype & Implementation
+Original statement:
+Accept job description, candidate resume, skills, experience and role requirements. Generate a skill comparison report.
+
+Let's break it down.
+
+A. Working Prototype
+
+Prototype means an initial working version of your application.
+
+It does not have to be a massive enterprise-level recruitment platform.
+
+It should demonstrate the main functionality of your idea.
+
+For example, your application could have:
+
+
+
+
+
+
+
+
+grovetechs.com
+
+
+- Job description input.
+- Resume upload.
+- Candidate information.
+- Analyse button.
+- Matching skills.
+- Missing skills.
+- Experience comparison.
+- Downloadable report.
+B. Implementation
+
+Implementation means actually developing the system.
+
+You cannot just submit an idea or a presentation.
+
+You need a functional application.
+
+C. Accept job description
+
+Your application should allow the user to provide a job description.
+
+Example:
+Job Role: Data Analyst
+
+Required Skills:
+Python, SQL, Excel, Power BI.
+
+Experience:
+2 years.
+
+
+D. Candidate resume
+
+Your application should accept the candidate's resume.
+
+Example:
+Candidate: Priya
+
+Skills:
+Python, SQL, Excel.
+
+Experience:
+3 years.
+
+
+E. Skills
+
+Skills are the specific abilities the company requires and the candidate possesses.
+
+Your application should extract and compare them.
+
+F. Experience
+
+Experience means how long a candidate has worked in a particular role or field.
+
+Example:
+- Required: 3 years.
+- Candidate: 2 years.
+- Difference: 1 year.
+G. Role requirements
+
+Role requirements are the conditions a company expects from a person applying for a particular position.
+
+For example:
+
+For a Data Analyst:
+- Python.
+- SQL.
+- Excel.
+- Power BI.
+- Data visualisation.
+- 2 years of experience.
+H. Generate a skill comparison report
+
+Your application should automatically create a report containing:
+- Candidate details.
+- Job requirements.
+- Extracted skills.
+- Matched skills.
+- Missing skills.
+- Additional skills.
+- Experience gap.
+- AI-generated observations.
+- Human review recommendation.
+This is your main application output.
+
+Deliverable 2: Prompt Engineering & Workflow Design
+Original statement:
+Create prompts for job requirement extraction, resume analysis and skill-gap identification.
+
+You need to create THREE different prompts.
+
+Let's understand each one.
+PROMPT 1
+Job Requirement Extraction Prompt
+
+Purpose: Understand what the company wants.
+
+Example prompt:
+You are an expert job requirement
+extraction assistant.
+
+Analyse the given job description.
+
+Extract:
+1. Job title.
+2. Technical skills.
+3. Soft skills.
+4. Required experience.
+5. Education requirements.
+6. Preferred qualifications.
+
+Return the result in valid JSON.
+
+
+Expected output:
+{
+  "job_title": "Data Analyst",
+  "technical_skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI"
+  ],
+  "soft_skills": [
+    "Communication"
+  ],
+  "experience": "2 years"
+}
+
+
+
+PROMPT 2
+Resume Analysis Prompt
+
+Purpose: Understand what the candidate possesses.
+
+Example prompt:
+You are a resume analysis assistant.
+
+Analyse the given candidate resume.
+
+Extract:
+1. Candidate name.
+2. Technical skills.
+3. Soft skills.
+4. Education.
+5. Work experience.
+6. Projects.
+7. Certifications.
+
+Do not assume skills that are not
+supported by the resume.
+
+Return the result in valid JSON.
+
+
+Expected output:
+{
+  "candidate": "Priya",
+  "technical_skills": [
+    "Python",
+    "SQL",
+    "Excel"
+  ],
+  "soft_skills": [
+    "Communication"
+  ],
+  "experience": "3 years"
+}
+
+
+
+PROMPT 3
+Skill-Gap Identification Prompt
+
+Purpose: Compare the company's requirements with the candidate's skills.
+
+Example prompt:
+You are a candidate skill comparison
+assistant.
+
+Compare the extracted job requirements
+with the extracted candidate information.
+
+Identify:
+1. Matched skills.
+2. Missing skills.
+3. Additional skills.
+4. Experience difference.
+5. Relevant observations.
+
+Do not make a hiring decision.
+
+Return a structured JSON report.
+
+
+Expected output:
+{
+  "matched_skills": [
+    "Python",
+    "SQL",
+    "Excel"
+  ],
+  "missing_skills": [
+    "Power BI"
+  ],
+  "additional_skills": [],
+  "experience_gap": 0
+}
+
+
+
+What does workflow design mean?
+Workflow design means planning how all the different stages connect.
+
+For example:
+- Prompt 1 receives the job description.
+- Prompt 2 receives the resume.
+- Prompt 3 receives both extracted outputs.
+- The application generates a final report.
+What are output comparisons?
+You should demonstrate how the output changes when you provide different inputs or use different prompt designs.
+
+For example:
+Prompt approach	Output
+Basic prompt	Unstructured paragraph
+Structured prompt	Categorised skills
+Structured prompt with constraints	Categorised skills, evidence and missing information
+
+This demonstrates why prompt engineering matters.
+
+Deliverable 3: Output Validation & Testing
+Original statement:
+Test five candidate profiles and verify extracted skills and matching results.
+
+Let's understand.
+
+Output validation
+
+Validation means checking whether the output generated by your AI is correct and follows the expected format.
+
+Suppose the resume says:
+Skills: Python, SQL, Java.
+
+
+But AI returns:
+Skills: Python, SQL, Java, Machine Learning.
+
+
+Machine Learning was never mentioned.
+
+Your system should identify that as an extraction error.
+
+Testing
+
+Testing means providing different inputs to your application to check whether it works correctly.
+
+Five candidate profiles
+
+You must test your system using five different candidate resumes.
+
+Let's create an example.
+
+Assume the company wants:
+- Python
+- SQL
+- Excel
+- Power BI
+- Communication
+- 2 years of experience
+Candidate 1: Aarav
+
+Skills: Python, SQL, Excel, Power BI, Communication.
+
+Experience: 3 years.
+Expected: All listed skills matched
+
+Candidate 2: Priya
+
+Skills: Python, SQL, Excel, Communication.
+
+Experience: 2 years.
+Expected: Power BI missing
+
+Candidate 3: Rahul
+
+Skills: Java, C++, HTML.
+
+Experience: 1 year.
+Expected: Most required skills missing
+
+Candidate 4: Sneha
+
+Skills: Python, SQL, Excel, Power BI, Tableau.
+
+Experience: 4 years.
+Expected: All listed technical skills matched; Communication not demonstrated
+
+Candidate 5: Rohan
+
+Skills: Python, Excel, Power BI, Communication.
+
+Experience: 1 year.
+Expected: SQL missing and experience below requirement
+
+These are illustrative test profiles.
+
+Your actual application must process all five profiles and produce their reports.
+
+What does verify mean?
+
+Verify means checking whether the AI's answer is correct.
+
+For example:
+Candidate	Expected missing skill	What AI reports	Verification
+Aarav	None	None	Correct
+Priya	Power BI	Power BI	Correct
+Rahul	Most requirements	Java, C++, HTML only	Correct
+Sneha	Communication	Communication	Incorrect if marked matched without evidence
+Rohan	SQL	SQL	Correct
+
+This is an important distinction: the AI must not claim a candidate has a skill merely because it is common for that job.
+
+Five test cases and verification
+
+You should create five testing scenarios and show:
+1. Input provided.
+2. Expected output.
+3. Actual output.
+4. Whether the result is correct.
+5. Any error discovered.
+A test case is a specific situation used to check whether your software behaves as expected.
+
+Deliverable 4: Automation, Demonstration & Explanation
+Original statement:
+Automate candidate report generation and storage.
+
+Let's divide this.
+
+Automation
+
+Automation means making the computer perform repetitive tasks without requiring a person to do every step manually.
+
+Without automation:
+1. Recruiter reads the resume.
+2. Recruiter compares skills.
+3. Recruiter writes the report.
+4. Recruiter saves the report.
+With your system:
+1. Recruiter uploads the resume.
+2. AI analyses it.
+3. The application compares skills.
+4. The application creates the report.
+5. The application saves the report.
+Candidate report generation
+
+Generation means creating something.
+
+Your application should automatically create a report after analysing the candidate.
+
+Storage
+
+Storage means saving information so that it can be accessed later.
+
+For example, your application could save:
+Candidate_Reports/
+    Aarav_Report.pdf
+    Priya_Report.pdf
+    Rahul_Report.pdf
+    Sneha_Report.pdf
+    Rohan_Report.pdf
+
+
+This is an example of local file storage.
+
+You could also use a database to store candidate details and reports.
+
+For a beginner prototype, saving reports as PDF or JSON files is sufficient to demonstrate storage.
+
+Demonstration
+
+Demonstration means showing your application working.
+
+For example:
+1. Open your application.
+2. Enter a job description.
+3. Upload a resume.
+4. Click Analyse.
+5. Show the matched skills.
+6. Show missing skills.
+7. Generate the report.
+8. Download the report.
+Explanation
+
+You must explain:
+- What the application does.
+- Why you created it.
+- How AI is used.
+- Which prompts are used.
+- How skills are compared.
+- How reports are generated.
+- What the limitations are.
+
+PART 7: Exactly what you need to submit
+Your case study contains six final submission requirements.
+
+Let's understand what each one means and what you should prepare.
+Your submission checklist
+0 of 6 completed
+
+0%
+
+
+
+[ ] 
+1. Working skill analysis system
+
+A functional application that accepts job descriptions and resumes and generates comparisons.
+
+
+[ ] 
+2. Three prompts and output comparisons
+
+Three prompts, their inputs, their outputs and comparisons showing their effectiveness.
+
+
+[ ] 
+3. Five candidate comparison samples
+
+Five different candidate profiles with their skill matching and gap reports.
+
+
+[ ] 
+4. Five test cases and verification
+
+Five test scenarios showing expected results, actual results and correctness.
+
+
+[ ] 
+5. Workflow diagram and automated reports
+
+A diagram showing the complete processing flow and saved candidate reports.
+
+
+[ ] 
+6. Final PDF report and demonstration video
+
+A documented project report and a video showing the working application.
+
+
+
+Let's understand the six items a little more.
+1. Working skill analysis system
+You need to submit the actual application.
+
+Not just screenshots.
+
+It should accept inputs and produce working results.
+2. Three prompts and output comparisons
+You need to submit the three prompts discussed earlier.
+
+You should also show what each prompt generates.
+3. Five candidate comparison samples
+You need five candidate examples and their generated reports.
+4. Five test cases and verification
+You need to show that the system works correctly under different circumstances.
+5. Workflow diagram and automated reports
+You need to show the complete workflow visually and provide examples of automatically generated reports.
+
+Here is an example workflow diagram:
+AI Recruitment Skill Analysis Workflow
+Input: Job Description
+
+Prompt 1: Job Requirement Extraction
+
+
+Input: Candidate Resume
+
+Prompt 2: Resume Analysis
+
+Prompt 3: Skill Comparison & Gap Identification
+
+Output: Matched Skills, Missing Skills & Experience Gap
+
+Automated Candidate Report
+
+Storage + Human Review
+
+
+6. Final PDF report and demonstration video
+You need two things:
+
+PDF report
+
+A proper document containing:
+1. Introduction.
+2. Problem statement.
+3. Objectives.
+4. Technologies used.
+5. System architecture.
+6. Workflow diagram.
+7. Three prompts.
+8. Implementation details.
+9. Five candidate samples.
+10. Five test cases.
+11. Results.
+12. Limitations and bias.
+13. Conclusion.
+Demonstration video
+
+A recording showing your application working.
+
+You should demonstrate at least one complete candidate analysis and ideally show the five candidate results.
+
+PART 8: How does AI actually work in your project?
+This is important because your subject is AI and Prompt Engineering, not just normal programming.
+
+There are two different things happening.
+1. AI processing
+AI is used for understanding unstructured text.
+
+For example:
+I have worked with Python
+for two years and have experience
+in database management using SQL.
+
+
+AI can understand that:
+- Python is a technical skill.
+- SQL is a technical skill.
+- The candidate mentions two years of Python experience.
+This requires language understanding.
+2. Programming logic
+Normal programming is used for predictable operations.
+
+For example:
+if (requiredSkill == candidateSkill)
+{
+    matched++;
+}
+else
+{
+    missing++;
+}
+
+
+This is normal programming logic.
+
+It is not AI.
+How they work together
+Task	Technology
+Understand job description	AI
+Extract skills	AI
+Understand resume	AI
+Compare extracted skills	Programming logic
+Calculate experience gap	Programming logic
+Generate observations	AI
+Create PDF	Programming library
+Save reports	File system/database
+
+You can also use AI for semantic skill matching, but it should be validated.
+
+For example:
+- JD says: Natural Language Processing.
+- Resume says: NLP.
+A semantic matching layer can recognise that these are equivalent.
+
+A simple exact-text comparison might fail to recognise them.
+
+PART 9: What technologies can you use?
+For a practical student-level prototype, one possible technology stack is:
+
+
+
+
+
+
+
+
+
+
+Google AI Studio
+
+Experiment with AI models and prompts, and obtain structured AI responses.
+
+Official website
+
+
+
+
+
+
+
+
+
+
+
+
+
+Python
+
+Backend processing, file handling, skill comparison and report generation.
+
+Official website
+
+
+
+
+
+
+
+
+
+
+
+
+
+Streamlit
+
+Create the application interface without complex frontend coding.
+
+Official website
+
+
+
+
+
+
+
+
+
+
+
+
+
+PDF extraction library
+
+Extract text from PDF resumes. For example, PyMuPDF.
+
+Documentation
+
+
+
+
+
+
+
+
+
+
+
+
+
+SQLite
+
+Store candidate details and analysis records.
+
+Official website
+
+
+
+You do not need to use every technology.
+
+The main objective is to demonstrate the complete workflow.
+
+PART 10: What is the actual difference between your project and a normal resume checker?
+This is a good question to understand before presenting.
+Normal resume checker	Your AI skill analysis system
+May search for keywords	Understands job and resume information using AI
+May count matching words	Extracts categorised skills
+May show a basic match percentage	Identifies matches and missing requirements
+Often produces a simple result	Generates structured skill-gap reports
+May not explain its results	Can provide evidence and explanations for human review
+
+Your project is more than checking whether the word Python appears in a resume.
+
+It is about designing a multi-stage AI workflow.
+
+PART 11: Important terms you must know for your viva
+Term	Simple meaning
+AI	Artificial Intelligence
+Prompt	Instruction given to an AI
+Prompt Engineering	Designing effective AI instructions
+Resume	Document containing candidate information
+Job Description	Document containing company requirements
+Recruiter	Person responsible for hiring
+Extraction	Taking useful information from text
+Structured Data	Organised information
+JSON	Format for storing and exchanging structured data
+Workflow	Sequence of connected steps
+Skill Matching	Comparing required and available skills
+Skill Gap	Missing or insufficiently demonstrated skill
+Prototype	Initial working version of a system
+Implementation	Actually building the system
+Validation	Checking the correctness of results
+Testing	Checking whether the application works
+Automation	Performing tasks automatically
+Storage	Saving information
+Bias	Unfair preference or discrimination
+Human Review	Checking AI results through a person
+OCR	Converting text in images into digital text
+Semantic Matching	Understanding similar meanings, not just identical words
+
+
+PART 12: Finally, what exactly are you building?
+Imagine you are a recruiter.
+
+You open your application.
+
+
+
+
+
+
+
+
+linkedin.com
+
+
+You see two input sections:
+
+Section 1: Job Description
+
+You upload or paste the company's job description.
+
+Section 2: Candidate Resume
+
+You upload a candidate's resume.
+
+You click:
+AI Skill Analysis
+Analyse candidate skills against the job requirements.
+Job Description
+
+Python Developer — Required skills: Python, SQL, Flask, Git.
+
+Candidate Resume
+
+Aarav — Python, SQL, C++, Git.
+
+Analyse Candidate
+
+
+Analysis result
+Matched skills
+3
+
+Missing skills
+1
+
+Matched: Python, SQL, Git
+
+Missing: Flask
+
+Additional: C++
+
+Human review: Required
+
+Then the system generates and saves the candidate's report.
+
+That is your complete case study in practical form.
+
+PART 13: The most important things to remember
+Let me summarise the entire case study in the simplest possible way.
+Your project in 7 steps
+1. Take the job description
+   
+   Understand what the company wants.
+2. Take the candidate resume
+   
+   Understand what the candidate knows.
+3. Use Prompt 1
+   
+   Extract job requirements.
+4. Use Prompt 2
+   
+   Extract candidate information.
+5. Use Prompt 3
+   
+   Compare skills and identify gaps.
+6. Generate a report
+   
+   Show matched skills, missing skills and experience differences.
+7. Save and verify
+   
+   Store the report and check the result through human review.
+
+The central idea of Case Study 49:
+
+You are building an AI-powered assistant for recruiters that reduces manual resume analysis by extracting job requirements, understanding candidate resumes, comparing skills, identifying gaps and generating structured reports.
+
+It does not replace recruiters. It helps recruiters make more informed decisions.
+
+One important question before we start implementation
+Since this is an AI and Prompt Engineering case study, I would recommend building a proper working web application rather than just a terminal program or a chatbot.
+
+Would you like to build this using Google AI Studio, with a polished interface, AI integration, resume uploads, five-candidate testing, automatic PDF reports and report storage?
+
+I can then take you through the entire project from absolute zero, including the prompts, architecture, code, testing and final submission documentation.

@@ -1,0 +1,6 @@
+{
+  "name": "ANVESHA",
+  "description": "India's AI-Powered Career Intelligence, Skill Analysis & Recruitment Ecosystem powered by ZIVA AI.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
