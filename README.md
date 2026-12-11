@@ -11,7 +11,7 @@
 
 ⚙️ **Backend Deployment:** [Render](https://anvesha-vtay.onrender.com)
 
-📄 **Case Study Report:** [View Report](./Report-PDF_ANVESHA_Case_Study_49_Akhila_150096725016_Report.pdf)
+📄 **Case Study Report:** [View Report](./Report-PDF_ANVESHA_Case_Study_49_Akhila_150096725016.pdf)
 
 🖼️ **PowerPointPresentation:** [View PPT](./PPT_ANVESHA_Case_Study_49_AKHILA_150096725016.pptx)
 
