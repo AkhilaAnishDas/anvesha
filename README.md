@@ -4,8 +4,15 @@
 
 <p align="center">   An AI-powered career intelligence platform that connects job requirements, candidate skills, and recruitment decisions through structured analysis and explainable AI. </p>
 
-🚀 **Live Demo:** [Click here to explore ANVESHA](https://anvesha-vtay.onrender.com)
+🚀 **Live Demo:** 🌐 [Click here to explore ANVESHA](https://anvesha-vtay.onrender.com) <br>
 
+📄 [Case Study Report](./ANVESHA_Case_Study_49_Akhila_150096725016_Report.pdf)
+<br>
+💻 [GitHub Repository](https://github.com/AkhilaAnishDas/anvesha)
+<br>
+🎥 [Project Demo Video](./anveshaaa.mp4)
+<br>
+👤 [GitHub Profile](https://github.com/AkhilaAnishDas)
 
 ---
 
@@ -381,4 +388,4 @@ ANVESHA demonstrates how artificial intelligence, structured information extract
 
 ## Developed By
 
-**GitHub:** [Akhila Anish Das](https://github.com/AkhilaAnishDas)
+**Linkedin Profile:** [Akhila Anish Das](https://www.linkedin.com/in/akhilaanishdas/)
