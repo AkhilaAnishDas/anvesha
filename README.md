@@ -1,8 +1,11 @@
 # ANVESHA — AI Career Intelligence & Skill Analysis Ecosystem by Akhila
 
-\<p align="center">   \<strong>Turning Career Data into Career Intelligence.\</strong> \</p>
+<p align="center">   <strong>Turning Career Data into Career Intelligence.</strong> </p>
 
-\<p align="center">   An AI-powered career intelligence platform that connects job requirements, candidate skills, and recruitment decisions through structured analysis and explainable AI. \</p>
+<p align="center">   An AI-powered career intelligence platform that connects job requirements, candidate skills, and recruitment decisions through structured analysis and explainable AI. </p>
+
+🚀 **Live Demo:** [Click here to explore ANVESHA](https://anvesha-vtay.onrender.com)
+
 
 ---
 
@@ -354,6 +357,11 @@ Potential future improvements include:
 | Full Name         | AI Career Intelligence & Skill Analysis Ecosystem        |
 | AI Companion      | ZIVA AI                                                  |
 | Case Study        | 49                                                       |
+| Student Name      | Akhila Anish Das                                         |
+| Roll No           | 150096725016                                             |
+| Cohort Name       | Larry Page 2025-2029                                     |
+| Course Name       | B.Tech in Computer Science and Engineering               |
+| Semester, Sprint  | III , 2                                                  |
 | Project Domain    | Artificial Intelligence & Career Technology              |
 | Application Type  | Full-Stack Web Application                               |
 | Primary Objective | AI-Based Job Description to Candidate Skill-Gap Analysis |
@@ -366,7 +374,11 @@ ANVESHA demonstrates how artificial intelligence, structured information extract
 
 **Built with the vision of making career opportunities more transparent, skill evaluation more structured, and recruitment more informed.**
 
-\<p align="center">
-&#x20; \<strong>ANVESHA × ZIVA AI\</strong>\<br/>
-&#x20; \<em>Discover. Analyse. Compare. Grow.\</em>
-\</p>
+<p align="center">
+&#x20; <strong>ANVESHA × ZIVA AI </strong><br/>
+&#x20; <em>Discover. Analyse. Compare. Grow.</em>
+</p>
+
+## Developed By
+
+**GitHub:** [Akhila Anish Das](https://github.com/AkhilaAnishDas)
