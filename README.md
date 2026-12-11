@@ -5,7 +5,7 @@
 <p align="center">   An AI-powered career intelligence platform that connects job requirements, candidate skills, and recruitment decisions through structured analysis and explainable AI. </p>
 
 
-## 🔗 Project Links
+## 🔗 Project Links >>>
 
 🚀 **Live Demo:** 🌐 [Explore ANVESHA](https://anvesha-plum.vercel.app/)
 
@@ -23,7 +23,7 @@
 ---
 
 
-## Overview
+## Overview >>>
 
 **ANVESHA** is an AI-powered career intelligence and skill analysis ecosystem designed to simplify the process of evaluating candidate profiles against job requirements.
 
@@ -35,7 +35,7 @@ Powered by **ZIVA AI**, its career companion, ANVESHA aims to support candidates
 
 ---
 
-## Key Features
+## Key Features >>>
 
 ### 1. AI-Powered Job Description Analysis
 
@@ -116,7 +116,7 @@ Visualizes the multi-stage AI processing pipeline:
 
 ---
 
-## How ANVESHA Works
+## How ANVESHA Works >>>
 
 ANVESHA follows a structured, multi-stage AI workflow.
 
@@ -152,7 +152,7 @@ The system is designed to make AI-assisted evaluation structured, explainable, a
 
 ---
 
-## Technology Stack
+## Technology Stack >>>
 
 | Category            | Technologies                                                 |
 | ------------------- | ------------------------------------------------------------ |
@@ -171,7 +171,7 @@ The system is designed to make AI-assisted evaluation structured, explainable, a
 
 ---
 
-## Project Structure
+## Project Structure >>>
 
 ```text
 ANVESHA/
@@ -231,7 +231,7 @@ ANVESHA/
 
 ---
 
-## Installation & Setup
+## Installation & Setup >>>
 
 ### Prerequisites
 
@@ -375,7 +375,7 @@ Potential future improvements include:
 | Roll No           | 150096725016                                             |
 | Cohort Name       | Larry Page 2025-2029                                     |
 | Course Name       | B.Tech in Computer Science and Engineering               |
-| Semester, Sprint  | III , 2                                                  |
+| Semester & Sprint | III  ,  II                                               |
 | Project Domain    | Artificial Intelligence & Career Technology              |
 | Application Type  | Full-Stack Web Application                               |
 | Primary Objective | AI-Based Job Description to Candidate Skill-Gap Analysis |
@@ -393,6 +393,6 @@ ANVESHA demonstrates how artificial intelligence, structured information extract
 &#x20; <em>Discover. Analyse. Compare. Grow.</em>
 </p>
 
-## Developed By
+## Developed By >>>
 
 **Linkedin Profile:** [Akhila Anish Das](https://www.linkedin.com/in/akhilaanishdas/)
