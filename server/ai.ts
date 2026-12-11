@@ -3,8 +3,9 @@ import { GoogleGenAI, Type, ThinkingLevel } from '@google/genai';
 import { getConfiguredGeminiKey } from './env.ts';
 import { readDb, writeDb } from './storage.ts';
 
-const MODEL_NAME = 'gemini-4-hydrogen';
-const FALLBACK_MODEL = 'gemini-3.1-flash-lite';
+// Stable Gemini API models. Both IDs are listed in Google's current model documentation.
+const MODEL_NAME = 'gemini-3.8-flash';
+const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
 let hydrogenCooldownUntil = 0;
 let searchGroundingCooldownUntil = 0;
 
@@ -90,58 +91,136 @@ function trackAiCall(): void {
   }
 }
 
+function getGeminiErrorDetails(err: unknown): {
+  message: string;
+  status?: number;
+  code?: string;
+} {
+  const value = err as {
+    message?: unknown;
+    status?: unknown;
+    code?: unknown;
+    response?: { status?: unknown };
+  } | null;
+
+  const message =
+    err instanceof Error
+      ? err.message
+      : typeof value?.message === 'string'
+        ? value.message
+        : String(err);
+
+  const rawStatus = value?.status ?? value?.response?.status;
+  const status = Number(rawStatus);
+
+  return {
+    message,
+    ...(Number.isFinite(status) && status > 0 ? { status } : {}),
+    ...(value?.code !== undefined ? { code: String(value.code) } : {})
+  };
+}
+
 function formatGeminiError(err: unknown): Error {
-  const raw = err instanceof Error ? err.message : String(err);
-  if (/API_KEY_INVALID|API key not valid|PERMISSION_DENIED|401|403/i.test(raw)) {
+  const details = getGeminiErrorDetails(err);
+  const raw = details.message;
+  const status = details.status;
+
+  if (/API_KEY_INVALID|API key not valid|PERMISSION_DENIED|unauthenticated/i.test(raw) || status === 401 || status === 403) {
     return new Error(
-      'Gemini API key was rejected (invalid or missing permissions). Verify GEMINI_API_KEY in .env (local) or Settings > Secrets (AI Studio).'
+      'Gemini API key was rejected or lacks permission. Verify GEMINI_API_KEY and confirm the Gemini API is enabled for its Google project.'
     );
   }
-  if (/503|UNAVAILABLE|high demand/i.test(raw)) {
-    return new Error('AI service is briefly busy. Please retry your action.');
+  if (/429|RESOURCE_EXHAUSTED|quota|rate.?limit/i.test(raw) || status === 429) {
+    return new Error(
+      'Gemini API quota or rate limit was reached. Check AI Studio usage and billing, then retry after the limit resets.'
+    );
   }
-  if (/429|RESOURCE_EXHAUSTED|quota/i.test(raw)) {
-    return new Error('AI service capacity reached temporarily. Please wait a few seconds and retry.');
+  if (/503|UNAVAILABLE|high demand|overloaded/i.test(raw) || status === 503) {
+    return new Error(
+      'Gemini is temporarily unavailable or overloaded. Please retry shortly; the backend log contains the original provider error.'
+    );
   }
-  if (/404|not found|not supported for generateContent/i.test(raw)) {
-    return new Error('Requested Gemini model is unavailable on this API key. Verify your Gemini API project billing/model access.');
+  if (/404|not found|not supported for generateContent/i.test(raw) || status === 404) {
+    return new Error(
+      'The configured Gemini model is unavailable for this API key. Verify model access and the model ID.'
+    );
   }
+  if (/timeout|ETIMEDOUT|ECONNRESET|ENOTFOUND|fetch failed/i.test(raw)) {
+    return new Error(
+      'The server could not connect to Gemini. Check the internet connection and retry.'
+    );
+  }
+
   return err instanceof Error ? err : new Error(raw);
 }
 
 async function withRetry<T>(fn: (modelName: string) => Promise<T>): Promise<T> {
-  const modelsToTry =
-    Date.now() < hydrogenCooldownUntil
-      ? [FALLBACK_MODEL, FALLBACK_MODEL, FALLBACK_MODEL, FALLBACK_MODEL, FALLBACK_MODEL]
-      : [MODEL_NAME, FALLBACK_MODEL, FALLBACK_MODEL, FALLBACK_MODEL, FALLBACK_MODEL, FALLBACK_MODEL];
+  const primaryCoolingDown = Date.now() < hydrogenCooldownUntil;
+  const attempts = primaryCoolingDown
+    ? [FALLBACK_MODEL, FALLBACK_MODEL]
+    : [MODEL_NAME, FALLBACK_MODEL, FALLBACK_MODEL];
 
   let lastError: unknown;
-  for (let i = 0; i < modelsToTry.length; i++) {
-    const activeModel = modelsToTry[i];
+
+  for (let i = 0; i < attempts.length; i++) {
+    const activeModel = attempts[i];
     await acquireGeminiSlot();
+
     try {
-      return await fn(activeModel);
+      console.info(`[ANVESHA] Gemini request attempt ${i + 1}/${attempts.length}: ${activeModel}`);
+      const result = await fn(activeModel);
+      console.info(`[ANVESHA] Gemini request succeeded: ${activeModel}`);
+      return result;
     } catch (err) {
       lastError = err;
-      const msg = err instanceof Error ? err.message : String(err);
-      if (/API_KEY_INVALID|API key not valid|PERMISSION_DENIED|403/i.test(msg)) {
+      const details = getGeminiErrorDetails(err);
+      const msg = details.message;
+      const status = details.status;
+
+      // Log the provider's original message so the UI's friendly error does not hide the cause.
+      // Never log the API key, uploaded document contents, or request payload.
+      console.error('[ANVESHA ORIGINAL GEMINI ERROR]', {
+        model: activeModel,
+        attempt: i + 1,
+        status: status ?? null,
+        code: details.code ?? null,
+        message: msg
+      });
+
+      const isAuthError =
+        /API_KEY_INVALID|API key not valid|PERMISSION_DENIED|unauthenticated/i.test(msg) ||
+        status === 401 || status === 403;
+
+      if (isAuthError) {
         throw formatGeminiError(err);
       }
-      const isRateOrBusy = /429|RESOURCE_EXHAUSTED|quota|503|UNAVAILABLE|high demand/i.test(msg);
-      if (activeModel === MODEL_NAME && isRateOrBusy) {
-        // Primary model hit quota: switch straight to fallback for 15 minutes
-        hydrogenCooldownUntil = Date.now() + 15 * 60_000;
-        continue;
+
+      const isUnavailableModel =
+        /404|not found|not supported for generateContent/i.test(msg) || status === 404;
+      const isTransient =
+        /429|RESOURCE_EXHAUSTED|quota|rate.?limit|500|502|503|504|UNAVAILABLE|high demand|overloaded|timeout|ETIMEDOUT|ECONNRESET|fetch failed/i.test(msg) ||
+        [429, 500, 502, 503, 504].includes(status ?? 0);
+
+      if (activeModel === MODEL_NAME && (isTransient || isUnavailableModel)) {
+        // Avoid repeatedly sending requests to a primary model that is currently unavailable.
+        hydrogenCooldownUntil = Date.now() + 5 * 60_000;
       }
-      if (i < modelsToTry.length - 1) {
-        const baseWait = isRateOrBusy ? 900 * (i + 1) : 450 * (i + 1);
-        const jitter = Math.floor(Math.random() * 250);
-        await new Promise((r) => setTimeout(r, baseWait + jitter));
+
+      if (!isTransient && !isUnavailableModel) {
+        throw formatGeminiError(err);
+      }
+
+      if (i < attempts.length - 1) {
+        const waitMs = Math.min(1000 * (i + 1), 3000);
+        console.warn(`[ANVESHA] Gemini retry scheduled in ${waitMs}ms using the next attempt.`);
+        await new Promise((resolve) => setTimeout(resolve, waitMs));
       }
     } finally {
       releaseGeminiSlot();
     }
   }
+
+  console.error('[ANVESHA] All Gemini attempts failed.', getGeminiErrorDetails(lastError));
   throw formatGeminiError(lastError);
 }
 
@@ -687,7 +766,11 @@ export async function extractTextFromDocumentViaGemini(
       config: activeModel === MODEL_NAME ? { thinkingConfig: { thinkingLevel: ThinkingLevel.LOW } } : undefined
     })
   );
-  return (response.text ?? '').trim();
+  const extractedText = (response.text ?? '').trim();
+  if (!extractedText) {
+    throw new Error(`Gemini returned an empty extraction result for ${fileName}.`);
+  }
+  return extractedText;
 }
 
 // ZIVA Career Companion Chat

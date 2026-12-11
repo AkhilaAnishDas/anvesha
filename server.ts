@@ -362,12 +362,21 @@ app.post('/api/files/extract', requireAuth, (req: AuthenticatedRequest, res) => 
         method: extracted.method,
         text: extracted.text
       });
-    } catch (extractErr) {
-      res.status(500).json({
-        error:
-          extractErr instanceof Error ? extractErr.message : 'Failed to extract document text.'
-      });
-    }
+
+} catch (extractErr) {
+  console.error(
+    '[ANVESHA FILE EXTRACTION ERROR]',
+    extractErr
+  );
+
+  res.status(500).json({
+    error:
+      extractErr instanceof Error
+        ? extractErr.message
+        : 'Failed to extract document text.'
+  });
+}
+
   });
 });
 
