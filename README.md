@@ -1,8 +1,8 @@
 # ANVESHA — AI Career Intelligence & Skill Analysis Ecosystem by Akhila
 
-\<p align="center">   \<strong>Turning Career Data into Career Intelligence.\</strong> \</p>
+<p align="center">   <strong>Turning Career Data into Career Intelligence.</strong> </p>
 
-\<p align="center">   An AI-powered career intelligence platform that connects job requirements, candidate skills, and recruitment decisions through structured analysis and explainable AI. \</p>
+<p align="center">   An AI-powered career intelligence platform that connects job requirements, candidate skills, and recruitment decisions through structured analysis and explainable AI. </p>
 
 ---
 
@@ -366,7 +366,7 @@ ANVESHA demonstrates how artificial intelligence, structured information extract
 
 **Built with the vision of making career opportunities more transparent, skill evaluation more structured, and recruitment more informed.**
 
-\<p align="center">
-&#x20; \<strong>ANVESHA × ZIVA AI\</strong>\<br/>
-&#x20; \<em>Discover. Analyse. Compare. Grow.\</em>
-\</p>
+<p align="center">
+&#x20; <strong>ANVESHA × ZIVA AI\</strong><br/>
+&#x20; <em>Discover. Analyse. Compare. Grow.</em>
+</p>
